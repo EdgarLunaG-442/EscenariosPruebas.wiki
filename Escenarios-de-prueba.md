@@ -75,7 +75,7 @@
 |15|Agregar post con imagen |1. Login|Pedro|
 |||2. navegar a listado de posts||
 |||3. agregar post||
-|||4. seleccionar boton añadir html y escribir tag html img con src = "https://ichef.bbci.co.uk/news/640/cpsprodpb/15A5F/production/_115017688_c6122844-332e-4516-a812-e56991e9374a.jpg"||
+|||4. seleccionar boton añadir html y escribir tag html img con una ruta específica||
 |||5. publicar||
 |16|Asignar etiqueta privada a página|1. Login|Ayrton|
 |||2. Navegar a etiquetas||
