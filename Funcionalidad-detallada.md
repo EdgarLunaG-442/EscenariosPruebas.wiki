@@ -14,18 +14,15 @@
 | Editar Post | Modificar contenido en este para que luego sea publicado | |
 | Eliminar Post | Borrar un post para que no aparezca más | |
 | Listar Posts | Mostrar todos los post en borrador y publicados | |
-
-| Crear Página en Draft
-| Publicar Página
-| Agendar publicación de Página
-| Agregar página a barra de navegación
-| Editar Página
-| Eliminar Página
-| Listar Páginas
-
-
-| Crear tag público
-| Crear tag privado
-| Asignar etiqueta a Post
-| Asignar etiqueta a Pagina
-| Eliminar etiqueta
+| Crear Página en Draft | Crear una pagina como borrador para luego publicarlo | |
+| Publicar Página | Publicar una página creada para que sea disponible al público | |
+| Agendar publicación de Página | Colocar una fecha para que sea publicada la página | |
+| Agregar página a barra de navegación | Con esto la página es accesible a los usuarios mediante la barra de navegación | |
+| Editar Página | Modificar contenido en este para que luego sea publicado | |
+| Eliminar Página | Borrar página para que no aparezca más | |
+| Listar Páginas | Mostrar todas las páginas en borrador y publicadas | |
+| Crear tag público | Un tag visible para el público | |
+| Crear tag privado | Un tag para categorizar contenido de manera interna | |
+| Asignar etiqueta a Post | Categorizar un post para que sea facilmente encontrado | |
+| Asignar etiqueta a Pagina | Categorizar una página para que sea facilmente encontrada | |
+| Eliminar etiqueta | Eliminar etiqueta para que ya no exista contenido relacionada a ella | |
