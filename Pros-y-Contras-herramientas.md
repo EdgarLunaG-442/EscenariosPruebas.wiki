@@ -11,6 +11,10 @@
 ## Playwright:
 | Pros         |Contras  |
 |------------- |---------|
+|Se puede usar en todos los navegadores Chromium, Firefox y WebKit.||
+|La API se puede utilizar en JavaScript y TypeScript, Python, C # y Java.||
+|Integración con Jest.||
+|Espere automáticamente a que los elementos estén listos antes de ejecutar acciones (como hacer clic, rellenar)||
 
 
 
