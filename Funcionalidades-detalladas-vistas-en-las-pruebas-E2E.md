@@ -1,5 +1,3 @@
-# Funcionalidad detallada
-
 | Funcionalidad | Descripción | Observación |
 |-------------- | ----------- | ----------- | 
 | Login         | Esta funcionalidad permite a los usuarios ingresar su usario y contraseña para acceder al panel de administración del CMS | |
