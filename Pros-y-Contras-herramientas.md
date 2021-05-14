@@ -1,5 +1,3 @@
-# Pros y Contras herramientas
-
 ## Kraken:
 | Pros         |Contras  |
 |------------- |---------|
