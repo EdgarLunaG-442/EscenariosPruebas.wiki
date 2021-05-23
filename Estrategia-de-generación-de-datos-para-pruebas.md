@@ -9,7 +9,7 @@ A partir de estos pasos se generaron 120 pruebas, en particular 6 entradas de da
 
 ## 1. Pruebas con datos generados apriori basadas en el conocimiento del modelo
 
-Gracias a nuestro conocimiento del producto y del dominio de los datos aceptados, para cada escenario generamos 4 entradas diferentes de datos para cada escenario con el fin de evaluar los datos extremos de las entradas. La generación de estas entradas fue manual justamente pensando en los valores extremos como datos vacíos, números negativos, valores muy grandes. Por lo cual, en nuestra estrategia el 67% de los escenarios fueron generados con datos a priori manuales, es decir 80 de 120.
+Gracias a nuestro conocimiento del producto y del dominio de los datos aceptados, generamos 4 entradas diferentes de datos para cada escenario de la entrega pasada con el fin de evaluar los datos extremos del dominio. La generación de estas entradas fue manual justamente pensando en los valores extremos como datos vacíos, números negativos, valores muy grandes. Por lo cual, en nuestra estrategia el 67% de los escenarios fueron generados con datos a priori manuales, es decir 80 de 120.
 
 ## 2. Pruebas con datos pseudo aleatorios basadas en archivos gigantes de Mockaroo
 
