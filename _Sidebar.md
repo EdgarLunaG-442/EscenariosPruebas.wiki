@@ -1,5 +1,8 @@
 ## Menú
 
+**Generacion de datos**
+- [Estrategia de generación de datos para las pruebas](https://github.com/EdgarLunaG-442/EscenariosPruebas/wiki/Estrategia-de-generaci%C3%B3n-de-datos-para-pruebas)
+
 **E2E Tests**
 - [Funcionalidades vistas](Funcionalidades-detalladas-vistas-en-las-pruebas-E2E)
 - [Escenarios de prueba E2E](Escenarios-de-prueba-E2E)
