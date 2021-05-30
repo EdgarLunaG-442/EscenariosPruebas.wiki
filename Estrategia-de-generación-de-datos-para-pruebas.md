@@ -5,7 +5,7 @@ Para realizar la generación de datos para los distintos escenarios, la estrateg
 2. Pruebas con datos pseudo aleatorios basadas en archivos gigantes de Mockaroo
 3. Pruebas con datos aleatorios sin semilla a partir de Faker.js
 
-A partir de estos pasos se generaron 120 pruebas, en particular 6 entradas de datos diferentes para cada uno de los 20 escenarios detallados en este [enlace](Escenarios-Fake-Data)
+A partir de estos pasos se generaron 120 pruebas, en particular 6 entradas de datos diferentes para cada uno de los 20 escenarios detallados en este [enlace](https://github.com/ayrtonpastor/EscenariosPruebas/wiki/Funcionalidades-detalladas-vistas-en-las-pruebas-E2E)
 
 ## 1. Pruebas con datos generados apriori basadas en el conocimiento del modelo
 
